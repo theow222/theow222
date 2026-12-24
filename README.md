@@ -1,6 +1,6 @@
 # Hi, I'm Theodore Woodley 👋
  
-Computer Systems Technology student at Fanshawe College.
+I study Computer Systems Technology at Fanshawe College.
  
 ### 🌐 [Visit my portfolio](https://theow222.github.io/)
  
