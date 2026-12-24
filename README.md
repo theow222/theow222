@@ -66,10 +66,4 @@ A virtual company environment built with Windows Server 2025 and VirtualBox, fea
 
 </div>
 
----
 
-<div align="center">
-
-<sub>LEARNING · BUILDING · DOCUMENTING</sub>
-
-</div>
